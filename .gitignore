@@ -1,0 +1,11 @@
+.idea/
+__pycache__/
+data/
+*.env
+*.sqlite3
+seed_stack/user_files
+seed_stack/db
+logs/
+*log
+venv/
+
